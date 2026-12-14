@@ -174,7 +174,7 @@ you a fully featured experience using simple bloat-free code.
 ## Contributing
 
 We'd love to accept your pull requests! Please send an email beforehand
-to Justine Tunney <jtunney@gmail.com> saying that you intend to assign
+to Justin Tunney <jtunney@gmail.com> saying that you intend to assign
 her the copyright to the changes you contribute to Bestline.
 
 Please do not contribute changes that have `#ifdef` statements. We don't
@@ -197,7 +197,7 @@ should automatically take care of binary notice compliance.
 ```
 The BSD-2 License
 
-Copyright 2018-2021 Justine Tunney <jtunney@gmail.com>
+Copyright 2018-2026 Justin Alexander Roberts Tunney <jtunney@gmail.com>
 Copyright 2010-2016 Salvatore Sanfilippo <antirez@gmail.com>
 Copyright 2010-2013 Pieter Noordhuis <pcnoordhuis@gmail.com>
 
